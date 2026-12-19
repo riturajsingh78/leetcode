@@ -14,7 +14,7 @@ public:
                 j++;
             }
             else{
-                i = j;
+                i++;
                 j++;
             }
         }
