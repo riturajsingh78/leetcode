@@ -11,16 +11,15 @@ public:
             if(prices[i] < prices[j+1]){
               int   diff = prices[j+1] - prices[i];
                 maxDiff = max(diff,maxDiff);
-                j++;
+                 j++;
             }
             else{
                 j++;
                 i=j;
             }
-
+            
         }
-            if (maxDiff > 0) return maxDiff;
-            else return 0;
+           return maxDiff;
         }
     
 };
