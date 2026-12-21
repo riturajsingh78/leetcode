@@ -1,23 +1,15 @@
 class Solution {
 public:
     bool checkIfPangram(string sentence) {
-        
-        unordered_set<int> st;
+        vector<int> seen(26,0);
 
-        for(int i = 0; i < sentence.size(); i++){
-            int ascii = int(sentence[i]);
-            st.insert(ascii);
+        for(char ch :sentence){
+            int index =  ch-'a';
+            seen[index]++;
         }
-
-        for(int i = 97; i <= 122 ; i++){
-            if(st.find(i) != st.end()){
-                continue;
-            }
-            else{
-                return false;
-            }
+        for(int &count :seen){
+            if(count==0) return false;
         }
-
         return true;
     }
 };
