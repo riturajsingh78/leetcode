@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/riturajsingh78/leetcode/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
 | [0079-word-search](https://github.com/riturajsingh78/leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/riturajsingh78/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/riturajsingh78/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/riturajsingh78/leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/riturajsingh78/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/riturajsingh78/leetcode/tree/master/0344-reverse-string) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
 | [0506-relative-ranks](https://github.com/riturajsingh78/leetcode/tree/master/0506-relative-ranks) |
 | [1288-remove-covered-intervals](https://github.com/riturajsingh78/leetcode/tree/master/1288-remove-covered-intervals) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/riturajsingh78/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
