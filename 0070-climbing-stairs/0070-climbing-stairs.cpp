@@ -2,20 +2,18 @@ class Solution {
 public:
     int climbStairs(int n) {
         
-   if( n <= 2) return n;  
-        vector<int> dp(n+1);
-        dp[0] = 0;
-        dp[1] = 1;
-        dp[2] = 2;
-        
-       int  i = 3;
-        while( i <= n){
-           dp[i] = dp[i-1] +dp[i-2];
-            i++;
+   if( n <=2 ) return n;  
+        int a = 1;
+        int b = 2;
+
+        int curr;
+       
+        for( int i = 3 ; i <= n; i++){
+              curr = a + b;
+             a = b;
+             b = curr;
+
         }
-        // for( int i = 4 ; i <= n; i++){
-            
-        // }
-        return dp[n];
+        return curr;
     }
 };
