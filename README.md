@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/riturajsingh78/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/riturajsingh78/leetcode/tree/master/0135-candy) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/riturajsingh78/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/riturajsingh78/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/riturajsingh78/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/riturajsingh78/leetcode/tree/master/0213-house-robber-ii) |
 | [0219-contains-duplicate-ii](https://github.com/riturajsingh78/leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/riturajsingh78/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/riturajsingh78/leetcode/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/riturajsingh78/leetcode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/riturajsingh78/leetcode/tree/master/0189-rotate-array) |
 | [0486-predict-the-winner](https://github.com/riturajsingh78/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/riturajsingh78/leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/riturajsingh78/leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/riturajsingh78/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/riturajsingh78/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/riturajsingh78/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/riturajsingh78/leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/riturajsingh78/leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/riturajsingh78/leetcode/tree/master/0443-string-compression) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/riturajsingh78/leetcode/tree/master/1793-maximum-score-of-a-good-subarray) |
