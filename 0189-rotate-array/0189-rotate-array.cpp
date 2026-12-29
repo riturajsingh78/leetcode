@@ -2,21 +2,31 @@ class Solution {
 public:
     vector<int> ans(vector<int>& nums, int &k){
        int n = nums.size();
-       int m = k;
-        
-        int i = n-k;
-        vector<int> temp;
-        while( k != 0){
-            temp.push_back(nums[i]);
-             k--;
-             i++;
-           
-        }
-        for(int j = 0; j <= n-m-1; j++){
-            temp.push_back(nums[j]);
-        }
+       int i = 0;
+       int j = n-1;
+       // rotate whole array
+       while( i<j){
+       swap(nums[i],nums[j]);
+          i++;
+          j--;
+       }
+        i=0;
+        j = k-1;
+       while( i<j ){
+        swap(nums[i],nums[j]);
+        i++;
+        j--;
+       }
+       i = k;
+       j = n-1;
 
-        return temp;
+       while( i<j ){
+        swap(nums[i],nums[j]);
+        i++;
+        j--;
+       }
+      
+        return nums;
     }
     void rotate(vector<int>& nums, int k) {
       int n = nums.size();
@@ -24,9 +34,9 @@ public:
       if( k > n){
         k = k%n;
       }
-      vector<int> temp = ans(nums, k);
+       ans(nums, k);
 
-        nums = temp;
+        nums;
 
     }
 };
