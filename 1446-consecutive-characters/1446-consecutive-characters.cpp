@@ -14,8 +14,9 @@ public:
              max_count = max(count,max_count);
             }
             else{
-                count = 0;
+                count = 1;
                 i=j;
+                j++;
                
             }
         }
