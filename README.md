@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/riturajsingh78/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/riturajsingh78/leetcode/tree/master/0213-house-robber-ii) |
 | [0219-contains-duplicate-ii](https://github.com/riturajsingh78/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0485-max-consecutive-ones](https://github.com/riturajsingh78/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/riturajsingh78/leetcode/tree/master/0486-predict-the-winner) |
 | [0506-relative-ranks](https://github.com/riturajsingh78/leetcode/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/riturajsingh78/leetcode/tree/master/0523-continuous-subarray-sum) |
