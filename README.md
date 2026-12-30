@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/riturajsingh78/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/riturajsingh78/leetcode/tree/master/0213-house-robber-ii) |
 | [0219-contains-duplicate-ii](https://github.com/riturajsingh78/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/riturajsingh78/leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/riturajsingh78/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/riturajsingh78/leetcode/tree/master/0486-predict-the-winner) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/riturajsingh78/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/riturajsingh78/leetcode/tree/master/0013-roman-to-integer) |
 | [0219-contains-duplicate-ii](https://github.com/riturajsingh78/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/riturajsingh78/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/riturajsingh78/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0523-continuous-subarray-sum](https://github.com/riturajsingh78/leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/riturajsingh78/leetcode/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/riturajsingh78/leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/riturajsingh78/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/riturajsingh78/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/riturajsingh78/leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/riturajsingh78/leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/riturajsingh78/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/riturajsingh78/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/riturajsingh78/leetcode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/riturajsingh78/leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/riturajsingh78/leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -219,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
+| [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [0506-relative-ranks](https://github.com/riturajsingh78/leetcode/tree/master/0506-relative-ranks) |
 | [1288-remove-covered-intervals](https://github.com/riturajsingh78/leetcode/tree/master/1288-remove-covered-intervals) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/riturajsingh78/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -355,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/riturajsingh78/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [0980-unique-paths-iii](https://github.com/riturajsingh78/leetcode/tree/master/0980-unique-paths-iii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/riturajsingh78/leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/riturajsingh78/leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
