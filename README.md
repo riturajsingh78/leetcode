@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/riturajsingh78/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/riturajsingh78/leetcode/tree/master/0135-candy) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/riturajsingh78/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/riturajsingh78/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/riturajsingh78/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/riturajsingh78/leetcode/tree/master/0213-house-robber-ii) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/riturajsingh78/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/riturajsingh78/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/riturajsingh78/leetcode/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/riturajsingh78/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/riturajsingh78/leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/riturajsingh78/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/riturajsingh78/leetcode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Segment Tree
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/riturajsingh78/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/riturajsingh78/leetcode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/riturajsingh78/leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -223,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
 | [0506-relative-ranks](https://github.com/riturajsingh78/leetcode/tree/master/0506-relative-ranks) |
 | [1288-remove-covered-intervals](https://github.com/riturajsingh78/leetcode/tree/master/1288-remove-covered-intervals) |
@@ -403,4 +408,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/riturajsingh78/leetcode/tree/master/0980-unique-paths-iii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
