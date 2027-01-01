@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/riturajsingh78/leetcode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/riturajsingh78/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/riturajsingh78/leetcode/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/riturajsingh78/leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/riturajsingh78/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/riturajsingh78/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/riturajsingh78/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/riturajsingh78/leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/riturajsingh78/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/riturajsingh78/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/riturajsingh78/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/riturajsingh78/leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/riturajsingh78/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/riturajsingh78/leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/riturajsingh78/leetcode/tree/master/0268-missing-number) |
@@ -420,4 +423,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/riturajsingh78/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/riturajsingh78/leetcode/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/riturajsingh78/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/riturajsingh78/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
